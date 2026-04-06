@@ -1,3 +1,7 @@
+"""
+Script para classificar imagens allsky usando o modelo de classificação de clima.
+
+"""
 import shutil
 import os
 from pathlib import Path

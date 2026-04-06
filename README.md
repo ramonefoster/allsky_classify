@@ -1,4 +1,5 @@
 # allskyClass
+Script para classificar imagens allsky usando o modelo de classificação de clima.
 
 ## Instruções de uso
 1. Clone o repositório
